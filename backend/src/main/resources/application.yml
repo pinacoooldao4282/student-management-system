@@ -1,0 +1,10 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: student-manager
+
+server:
+  port: 8080
+  error:
+    include-message: always
